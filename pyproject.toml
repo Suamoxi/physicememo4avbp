@@ -111,6 +111,10 @@ all = [
 ]
 
 
+[tool.uv]
+no-build-isolation-package = ["physicsnemo", "torch_scatter"]
+
+
 [tool.setuptools.dynamic]
 version = {attr = "physicsnemo.__version__"}
 
